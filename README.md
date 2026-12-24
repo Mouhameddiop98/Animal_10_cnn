@@ -1,6 +1,6 @@
 # Animals-10 : CNN de zéro vs transfert d'apprentissage (`MobileNet-V3 Small`)
 
-Projet du **Master IA (cohorte de mars)** comparant un réseau convolutif entraîné de zéro (`SmallCNN`) et un modèle préentraîné ([MobileNet-V3 Small](https://www.google.com/url?q=https%3A%2F%2Fdocs.pytorch.org%2Fvision%2Fstable%2Fmodels.html)) sur les 10 classes du jeu de données [Animals-10](https://www.google.com/url?q=https%3A%2F%2Fwww.kaggle.com%2Fdatasets%2Falessiocorrado99%2Fanimals10).
+Projet comparant un réseau convolutif entraîné de zéro (`SmallCNN`) et un modèle préentraîné ([MobileNet-V3 Small](https://www.google.com/url?q=https%3A%2F%2Fdocs.pytorch.org%2Fvision%2Fstable%2Fmodels.html)) sur les 10 classes du jeu de données [Animals-10](https://www.google.com/url?q=https%3A%2F%2Fwww.kaggle.com%2Fdatasets%2Falessiocorrado99%2Fanimals10).
 
 ---
 
